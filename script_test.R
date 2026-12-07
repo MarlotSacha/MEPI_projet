@@ -1,1 +1,3 @@
 Bonjour
+
+modele = 12
